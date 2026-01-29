@@ -1,0 +1,17 @@
+
+
+### ReAct Agent Architecture
+
+#### Aim
+This is the intuition behind ReAct, a general agent architecture.
+
+1. act - let the model call specific tools
+2. observe - pass the tool output back to the model
+3. reason - let the model reason about the tool output to decide what to do next (e.g., call another tool or just respond directly)
+
+
+
+step 1 -- Give input --> 1) Act -> model make specific Tool call  -> 
+                        control return to the  model -> 2) observe - > Think if another too is needed to call the make 
+                        3) another tool call this process is continue until the 
+                        model is not satisfy => end
